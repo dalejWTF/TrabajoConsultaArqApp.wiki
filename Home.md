@@ -13,11 +13,24 @@ Cada estilo arquitectónico describe una categoría del sistema que incluye:
 ## Estilo Basado en Servicios
 ## Estilo Orientado a Servicios
 
-Es un tipo de diseño de software que permite reutilizar sus elementos gracias a las interfaces de servicios que se comunican a través de una red con un lenguaje común.
+Conocido también como SOA por sus siglas en inglés, es un concepto de arquitectura de software que define la utilización de servicios (programas o rutinas que realizan una función específica) para dar soporte a los requisitos del negocio.
+
+En otras palabras, la SOA integra los elementos del software que se implementan y se mantienen por separado, y permite que se comuniquen entre sí y trabajen en conjunto para formar aplicaciones de software en distintos sistemas.
+
+###  Beneficios de la Arquitectura Orientada a Servicios son:
+
+* Aumento de la eficiencia en los procesos.
+* Amortización de la inversión realizada en sistemas.
+* Reducción de costes de mantenimiento.
+* Facilita la adaptación al cambio, con la integración con sistemas heredados.
+* Fomento de la innovación orientada al desarrollo de servicios, acordes con el dinamismo de mercado. Se modernizan los sistemas obsoletos por razones económicas, funcionales o técnicas.
+* Simplificación del diseño, optimizando la capacidad de organización.
 
 ## Microservicios
+
 ## Referencias Bibliográficas
 1. Ecured.cu. 2019. Estilos arquitectónicos - EcuRed. [online] Disponible en: <https://www.ecured.cu/Estilos_arquitect%C3%B3nicos> [Accedido 6 de noviembre de 2021].
-2. Red Hat. n.d. ¿Qué es la arquitectura orientada a los servicios (SOA)?. [online] Disponible en: <https://www.redhat.com/es/topics/cloud-native-apps/what-is-service-oriented-architecture> [Accedido 6 November 2021].
+2. Red Hat. n.d. ¿Qué es la arquitectura orientada a los servicios (SOA)?. [online] Disponible en: <https://www.redhat.com/es/topics/cloud-native-apps/what-is-service-oriented-architecture> [Accedido 6 de noviembre de 2021].
+3. eCityclic by SEMIC. 2020. ¿Qué es SOA o Arquitectura Orientada a Servicios?. [online] Disponible en: <https://www.ecityclic.com/es/noticias/que-es-soa-o-arquitectura-orientada-a-servicios> [Accedido 6 de noviembre de 2021].
 
 
